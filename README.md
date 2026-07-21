@@ -1,1 +1,3 @@
-# nextflow-mcp
+# Nextflow MCP
+
+This is my Academy MCP project.
